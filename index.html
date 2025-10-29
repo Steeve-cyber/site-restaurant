@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Mardi 105 - European & Malagasy Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Le Mardi 105</div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#reservation" class="book-btn">Book a Table</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Savor the Taste of Europe and Madagascar</h1>
+            <p>Where tradition meets creativity — enjoy authentic dishes and wood-fired pizzas in a cozy atmosphere.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">See Our Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2>Our Specialties</h2>
+        <div class="menu-container">
+            <!-- European Cuisine -->
+            <div class="menu-category">
+                <h3>European Cuisine</h3>
+                <div class="menu-items" id="european-menu">
+                    <div class="menu-item fade-in">
+                        <div class="menu-image">
+                            <img src="images/beef-bourguignon.jpg" alt="Beef Bourguignon">
+                        </div>
+                        <div class="menu-info">
+                            <h4>Beef Bourguignon</h4>
+                            <p>Classic French beef stew with red wine sauce</p>
+                            <span class="price">75,000 Ar</span>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-image">
+                            <img src="images/cordon-bleu.jpg" alt="Chicken Cordon Bleu">
+                        </div>
+                        <div class="menu-info">
+                            <h4>Chicken Cordon Bleu</h4>
+                            <p>Breaded chicken filled with ham and cheese</p>
+                            <span class="price">65,000 Ar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Malagasy Favorites -->
+            <div class="menu-category">
+                <h3>Malagasy Favorites</h3>
+                <div class="menu-items" id="malagasy-menu">
+                    <div class="menu-item fade-in">
+                        <div class="menu-image">
+                            <img src="images/romazava.jpg" alt="Romazava">
+                        </div>
+                        <div class="menu-info">
+                            <h4>Romazava</h4>
+                            <p>Traditional Malagasy meat and vegetable stew</p>
+                            <span class="price">45,000 Ar</span>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-image">
+                            <img src="images/ravitoto.jpg" alt="Ravitoto">
+                        </div>
+                        <div class="menu-info">
+                            <h4>Ravitoto</h4>
+                            <p>Cassava leaves with pork</p>
+                            <span class="price">40,000 Ar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Pizzas & Snacks -->
+            <div class="menu-category">
+                <h3>Pizzas & Snacks</h3>
+                <div class="menu-items" id="pizza-menu">
+                    <div class="menu-item fade-in">
+                        <div class="menu-image">
+                            <img src="images/margherita.jpg" alt="Pizza Margherita">
+                        </div>
+                        <div class="menu-info">
+                            <h4>Margherita</h4>
+                            <p>Fresh tomatoes, mozzarella, and basil</p>
+                            <span class="price">55,000 Ar</span>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-image">
+                            <img src="images/quattro-formaggi.jpg" alt="Quattro Formaggi">
+                        </div>
+                        <div class="menu-info">
+                            <h4>Quattro Formaggi</h4>
+                            <p>Four cheese blend pizza</p>
+                            <span class="price">65,000 Ar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Le Mardi 105</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Located in Talatamaty, Le Mardi 105 brings together Malagasy passion and European flavors. Whether for a family meal or a business lunch, our warm service and authentic recipes guarantee an unforgettable experience.</p>
+            </div>
+            <div class="about-images">
+                
+                <img src="images/chef.webp" alt="Our Chef">
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <h2>Discover Our Atmosphere</h2>
+        <div class="gallery-grid">
+            <!-- Gallery items will be added via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <h2>Book Your Table</h2>
+        <form id="reservationForm" class="reservation-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <input type="date" name="date" required>
+            <input type="time" name="time" required>
+            <select name="guests" required>
+                <option value="">Number of Guests</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5+">5+ People</option>
+            </select>
+            <textarea name="message" placeholder="Special Requests"></textarea>
+            <button type="submit" class="btn btn-primary">Reserve Now</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Talatamaty, Madagascar</p>
+                <p><i class="fas fa-phone"></i> 034 402 4621</p>
+                <p><i class="fas fa-envelope"></i> francksteven635@gmail.com</p>
+            </div>
+            <div class="map">
+                <!-- Google Maps iframe will go here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Le Mardi 105</div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservation">Reservation</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="copyright">
+                © 2025 Le Mardi 105. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
